@@ -1,0 +1,21 @@
+{
+  "name": "Lista de Tarefas PWA",
+  "short_name": "Tarefas",
+  "description": "Um aplicativo de lista de tarefas simples e eficiente.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00878a",
+  "icons": [
+    {
+      "src": "images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

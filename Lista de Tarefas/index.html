@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="/manifest.json">
+  <title>Lista de Tarefas</title>
+</head>
+<body>
+    <div class="todo-app">
+        <h2>Lista de Tarefas</h2>
+        <div class="row">
+            <input type="text" id="input-box" placeholder="Adicione sua tarefa">
+            <button onclick="addTask()">Adicionar</button>
+        </div>
+        <ul id="list-container">
+            <!-- As tarefas serão adicionadas aqui pelo JavaScript -->
+        </ul>
+    </div>
+    <div id="observation-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h4>Observações da Tarefa</h4>
+        <p id="task-title"></p>
+        <textarea id="observation-text" rows="5" placeholder="Digite suas observações aqui..."></textarea>
+        <div class="modal-buttons">
+          <button id="save-obs-btn">Salvar</button>
+          <button id="back-obs-btn">Voltar</button>
+        </div>
+      </div>
+    </div> 
+     <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/service-worker.js').then(function(registration) {
+                    console.log('ServiceWorker registrado com sucesso: ', registration.scope);
+                }, function(err) {
+                    console.log('Falha no registro do ServiceWorker: ', err);
+                });
+            });
+        }
+    </script>                                                                                                                                                                                                                                                                                                                                     
+    <script src="script.js"></script>
+
+</table>
+</body>
+</html>
